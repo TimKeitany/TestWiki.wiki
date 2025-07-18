@@ -1,7 +1,7 @@
 # 🚨 Incident Reports / Postmortems
 
 This page lists all major incidents, their root causes, and what was done to fix and prevent them.
->>>> [Postmortem Template](incidents/IR-IR-YYYY-MM-DD.md) <<<<
+[Postmortem Template](incidents/IR-IR-YYYY-MM-DD.md)
 
 | Date       | Title / Summary                  | Severity | Impacted Systems | Status  | Link to Report         |
 |------------|----------------------------------|----------|------------------|---------|------------------------|
